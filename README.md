@@ -13,7 +13,7 @@ A single-page portfolio with these sections:
 - **Experience**: summer 2026 training department internship at Nordex Enerji A.Ş. (Çiğli, Izmir)
 - **Projects**: course and capstone work, listed below
 - **Skills**: energy topics, software and programming, professional skills
-- **Contact**: email, phone, LinkedIn and location links
+- **Contact**: email, GitHub, LinkedIn and location links
 
 ### Featured projects
 
